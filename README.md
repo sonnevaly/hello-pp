@@ -2,6 +2,8 @@
 
 A phone-first guide to Phnom Penh landmarks. A visitor scans a QR code at a landmark and its page opens. Built with Nuxt 3 and Tailwind CSS as a static site, with no backend.
 
+Live site: https://hello-pp.vercel.app. Every push to `main` updates it.
+
 ## Run it locally
 
 You need Node.js 22 or newer.
