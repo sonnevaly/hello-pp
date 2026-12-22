@@ -1,0 +1,192 @@
+{
+  "order": 2,
+  "checked": true,
+  "name": {
+    "en": "National Museum",
+    "km": "សារមន្ទីរជាតិ",
+    "zh": "国家博物馆",
+    "ko": "국립박물관",
+    "ja": "国立博物館"
+  },
+  "image": {
+    "src": "/images/national-museum.webp",
+    "widths": [
+      800,
+      1280,
+      1920
+    ],
+    "alt": {
+      "en": "The red towers and garden of the National Museum",
+      "km": "ប្រាង្គពណ៌ក្រហម និងសួនច្បារនៃសារមន្ទីរជាតិ"
+    },
+    "position": "50% 45%",
+    "credit": {
+      "title": "2016 Phnom Penh, Muzeum Narodowe Kambodży (03)",
+      "by": "Marcin Konsek",
+      "url": "https://commons.wikimedia.org/w/index.php?curid=58344251",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  "drawing": "/images/route/national-museum.svg",
+  "audio": {
+    "en": "",
+    "km": ""
+  },
+  "facts": {
+    "hours": {
+      "en": "8:00–17:00, last ticket 16:30",
+      "km": "៨:០០–១៧:០០ សំបុត្រចុងក្រោយ ១៦:៣០"
+    },
+    "fee": {
+      "en": "About US$10 for foreigners",
+      "km": "ប្រហែល ១០ ដុល្លារ សម្រាប់ជនបរទេស"
+    },
+    "feeShort": {
+      "en": "About US$10",
+      "km": "ប្រហែល ១០ ដុល្លារ"
+    },
+    "time": {
+      "en": "1.5 to 2 hours",
+      "km": "១,៥ ទៅ ២ ម៉ោង"
+    }
+  },
+  "history": {
+    "en": [
+      "The National Museum holds one of the world's largest collections of Khmer art. George Groslier designed the red building using forms from Khmer temples, and it opened in 1920.",
+      "The museum was abandoned under the Khmer Rouge between 1975 and 1979, and many of its staff lost their lives. It reopened in 1979.",
+      "In recent years, statues that were looted and sold abroad have been returning to Cambodia."
+    ],
+    "km": [
+      "សារមន្ទីរជាតិរក្សាទុកបណ្តុំសិល្បៈខ្មែរដ៏ធំបំផុតមួយក្នុងពិភពលោក។ លោក George Groslier បានរចនាអគារពណ៌ក្រហមនេះ ដោយយកគំរូតាមប្រាសាទខ្មែរ ហើយសារមន្ទីរបានបើកនៅឆ្នាំ ១៩២០។",
+      "សារមន្ទីរត្រូវបានបោះបង់ចោលក្នុងរបបខ្មែរក្រហម ពីឆ្នាំ ១៩៧៥ ដល់ ១៩៧៩ ហើយបុគ្គលិកជាច្រើនបានបាត់បង់ជីវិត។ សារមន្ទីរបានបើកឡើងវិញនៅឆ្នាំ ១៩៧៩។",
+      "ក្នុងប៉ុន្មានឆ្នាំថ្មីៗនេះ រូបចម្លាក់ដែលត្រូវបានលួច និងលក់ទៅក្រៅប្រទេស កំពុងត្រឡប់មកកម្ពុជាវិញ។"
+    ]
+  },
+  "etiquette": {
+    "en": [
+      "Ask the staff before you take photos in the galleries, and never use flash. Photos are fine in the courtyard.",
+      "Some visitors come to pray at the statues. Keep your voice low and give them space."
+    ],
+    "km": [
+      "សូមសួរបុគ្គលិកមុនពេលថតរូបក្នុងបន្ទប់តាំងពិព័រណ៍ ហើយកុំប្រើពន្លឺ Flash។ អ្នកអាចថតរូបនៅទីធ្លាខាងក្នុងបាន។",
+      "ភ្ញៀវខ្លះមកបន់ស្រន់នៅមុខរូបចម្លាក់។ សូមនិយាយតិចៗ និងទុកកន្លែងឱ្យពួកគេ។"
+    ]
+  },
+  "nearby": [
+    {
+      "name": {
+        "en": "Street 178",
+        "km": "ផ្លូវលេខ ១៧៨"
+      },
+      "image": {
+        "src": "/images/street-178-museum.webp",
+        "widths": [
+          800,
+          1280,
+          1920
+        ],
+        "alt": {
+          "en": "The National Museum, beside Street 178",
+          "km": "សារមន្ទីរជាតិ នៅក្បែរផ្លូវលេខ ១៧៨"
+        },
+        "position": "50% 40%",
+        "credit": {
+          "title": "2016 Phnom Penh, Muzeum Narodowe Kambodży (15)",
+          "by": "Marcin Konsek",
+          "url": "https://commons.wikimedia.org/w/index.php?curid=58344353",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      },
+      "type": {
+        "en": "Art and souvenirs",
+        "km": "សិល្បៈ និងវត្ថុអនុស្សាវរីយ៍"
+      },
+      "note": {
+        "en": "Known as Art Street. Small galleries and shops sell art, souvenirs and silk, next to the National Museum.",
+        "km": "គេស្គាល់ថាជាផ្លូវសិល្បៈ។ មានវិចិត្រសាល និងហាងតូចៗលក់ស្នាដៃសិល្បៈ វត្ថុអនុស្សាវរីយ៍ និងសូត្រ នៅជាប់សារមន្ទីរជាតិ។"
+      },
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Street+178+National+Museum+Phnom+Penh"
+    },
+    {
+      "name": {
+        "en": "Kandal Market",
+        "km": "ផ្សារកណ្តាល"
+      },
+      "image": {
+        "src": "/images/kandal-market.webp",
+        "widths": [
+          800,
+          1280,
+          1920
+        ],
+        "alt": {
+          "en": "Food stalls at Kandal Market",
+          "km": "តូបអាហារនៅផ្សារកណ្តាល"
+        },
+        "credit": {
+          "title": "Kandal Market",
+          "by": "Photogoddle",
+          "url": "https://commons.wikimedia.org/w/index.php?curid=76207771",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      },
+      "type": {
+        "en": "Local market",
+        "km": "ផ្សារ"
+      },
+      "note": {
+        "en": "A busy neighbourhood market with fresh food and street snacks. Come hungry.",
+        "km": "ផ្សារដ៏មមាញឹករបស់អ្នកស្រុក មានអាហារស្រស់ និងអាហារសម្រន់។"
+      },
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Phsar+Kandal+Phnom+Penh",
+      "walkMinutes": 8
+    },
+    {
+      "name": {
+        "en": "Sisowath Quay restaurants",
+        "km": "ភោជនីយដ្ឋានតាមមាត់ទន្លេ"
+      },
+      "image": {
+        "src": "/images/sisowath-quay-restaurants.webp",
+        "widths": [
+          800,
+          1024
+        ],
+        "alt": {
+          "en": "Tuk-tuks outside a restaurant by the river",
+          "km": "តុកតុកនៅមុខភោជនីយដ្ឋានក្បែរទន្លេ"
+        },
+        "credit": {
+          "title": "the fcc",
+          "by": "rubixcuben",
+          "url": "https://www.flickr.com/photos/43153309@N00/4062238145",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+        }
+      },
+      "type": {
+        "en": "Restaurants and cafés",
+        "km": "ភោជនីយដ្ឋាន និងហាងកាហ្វេ"
+      },
+      "note": {
+        "en": "Plenty of places to eat and drink facing the river. Best when the sun goes down.",
+        "km": "មានកន្លែងញ៉ាំអាហារ និងភេសជ្ជៈជាច្រើនទល់មុខទន្លេ។ ល្អបំផុតពេលថ្ងៃលិច។"
+      },
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=restaurants+Sisowath+Quay+Phnom+Penh"
+    }
+  ],
+  "mapsDestination": "National Museum of Cambodia, Phnom Penh, Cambodia",
+  "next": "central-market",
+  "nextWalkMinutes": 20,
+  "nextNote": {
+    "en": "Too hot to walk? Take a tuk-tuk.",
+    "km": "ក្តៅពេកមិនអាចដើរ? សូមជិះតុកតុក។"
+  },
+  "notice": {
+    "en": "Most guides say it stays open all day, but the tourism ministry lists a break from 11:30 to 13:30. Avoid those hours to be safe.",
+    "km": "មគ្គុទ្ទេសក៍ភាគច្រើនថាបើកពេញមួយថ្ងៃ ប៉ុន្តែក្រសួងទេសចរណ៍ចុះថាសម្រាកពីម៉ោង ១១:៣០ ដល់ ១៣:៣០។ ដើម្បីឱ្យប្រាកដ សូមជៀសវាងម៉ោងនោះ។"
+  }
+}

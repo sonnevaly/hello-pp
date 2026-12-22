@@ -1,0 +1,159 @@
+{
+  "order": 4,
+  "checked": true,
+  "name": {
+    "en": "Wat Phnom",
+    "km": "វត្តភ្នំ",
+    "zh": "塔仔山",
+    "ko": "왓 프놈",
+    "ja": "ワット・プノン"
+  },
+  "image": {
+    "src": "/images/wat-phnom.webp",
+    "widths": [
+      800,
+      1280,
+      1920
+    ],
+    "alt": {
+      "en": "The temple and stupa of Wat Phnom",
+      "km": "ព្រះវិហារ និងចេតិយវត្តភ្នំ"
+    },
+    "position": "50% 45%",
+    "credit": {
+      "title": "2016 Phnom Penh, Wat Phnom (07)",
+      "by": "Marcin Konsek",
+      "url": "https://commons.wikimedia.org/w/index.php?curid=58333456",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  "drawing": "/images/route/wat-phnom.svg",
+  "audio": {
+    "en": "",
+    "km": ""
+  },
+  "facts": {
+    "hours": {
+      "en": "7:00–18:00",
+      "km": "៧:០០–១៨:០០"
+    },
+    "fee": {
+      "en": "About US$1 for foreigners",
+      "km": "ប្រហែល ១ ដុល្លារ សម្រាប់ជនបរទេស"
+    },
+    "feeShort": {
+      "en": "About US$1",
+      "km": "ប្រហែល ១ ដុល្លារ"
+    },
+    "time": {
+      "en": "About 45 minutes",
+      "km": "ប្រហែល ៤៥ នាទី"
+    },
+    "dress": {
+      "en": "Shoulders and knees covered",
+      "km": "បិទបាំងស្មា និងជង្គង់"
+    }
+  },
+  "history": {
+    "en": [
+      "Wat Phnom is the hill temple that gave Phnom Penh its name. According to legend, in 1372 a woman named Penh found sacred statues inside a koki tree floating in the river. She had a hill raised and a shrine built on top to keep them.",
+      "The temple has been rebuilt several times, most recently in 1926. The large stupa beside it holds the ashes of King Ponhea Yat, who made Phnom Penh his capital in the 15th century.",
+      "Look for the small shrine to Lady Penh, where people still bring prayers and offerings."
+    ],
+    "km": [
+      "វត្តភ្នំជាវត្តលើទួលដែលជាប្រភពនៃឈ្មោះទីក្រុងភ្នំពេញ។ តាមរឿងព្រេង នៅឆ្នាំ ១៣៧២ ស្ត្រីម្នាក់ឈ្មោះ ដូនពេញ បានរកឃើញបដិមាសក្ការៈ នៅក្នុងដើមគគីរដែលអណ្តែតតាមទន្លេ។ លោកយាយបានឱ្យគេពូនទួល ហើយសង់អាស្រមតូចមួយនៅខាងលើ ដើម្បីតម្កល់បដិមាទាំងនោះ។",
+      "វិហារត្រូវបានសាងសង់ឡើងវិញច្រើនដង ដែលចុងក្រោយគឺនៅឆ្នាំ ១៩២៦។ ចេតិយធំនៅក្បែរនោះតម្កល់ព្រះអដ្ឋិធាតុរបស់ព្រះបាទពញាយ៉ាត ដែលបានយកភ្នំពេញធ្វើជារាជធានីនៅសតវត្សរ៍ទី ១៥។",
+      "សូមរកមើលអាស្រមតូចរបស់ដូនពេញ ដែលប្រជាជននៅតែមកបន់ស្រន់ និងថ្វាយដង្វាយ។"
+    ]
+  },
+  "etiquette": {
+    "en": [
+      "Take off your shoes and hat before you enter the temple.",
+      "Ask before you photograph monks. Women should not touch monks.",
+      "Do not touch the head of a Buddha statue or point your feet at one."
+    ],
+    "km": [
+      "សូមដោះស្បែកជើង និងមួក មុនពេលចូលព្រះវិហារ។",
+      "សូមសុំការអនុញ្ញាត មុនពេលថតរូបព្រះសង្ឃ។ ស្ត្រីមិនត្រូវប៉ះព្រះសង្ឃទេ។",
+      "សូមកុំប៉ះព្រះសិរនៃព្រះពុទ្ធរូប ឬបែរបាតជើងទៅរកព្រះពុទ្ធរូប។"
+    ]
+  },
+  "nearby": [
+    {
+      "name": {
+        "en": "SOSORO Museum",
+        "km": "សារមន្ទីរព្រះស្រី៎ឦសានវរ្ម័ន"
+      },
+      "image": {
+        "src": "/images/sosoro-museum.webp",
+        "widths": [
+          800,
+          1280,
+          1920
+        ],
+        "alt": {
+          "en": "The front of the SOSORO Museum",
+          "km": "ខាងមុខសារមន្ទីរព្រះស្រី៎ឦសានវរ្ម័ន"
+        },
+        "position": "50% 30%",
+        "credit": {
+          "title": "Preah Srey Içanavarman Museum",
+          "by": "Kiensvay",
+          "url": "https://commons.wikimedia.org/wiki/File:Preah_Srey_I%C3%A7anavarman_Museum.jpg",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+        }
+      },
+      "type": {
+        "en": "Museum and gift shop",
+        "km": "សារមន្ទីរ និងហាងវត្ថុអនុស្សាវរីយ៍"
+      },
+      "note": {
+        "en": "The story of Cambodia told through its money, with a small shop of local products. Usually open Tuesday to Sunday, 9:00–18:00.",
+        "km": "រឿងរ៉ាវរបស់កម្ពុជាតាមរយៈរូបិយវត្ថុ ព្រមទាំងមានហាងតូចលក់ផលិតផលក្នុងស្រុក។ ជាធម្មតាបើកពីថ្ងៃអង្គារ ដល់ថ្ងៃអាទិត្យ ម៉ោង ៩:០០–១៨:០០។"
+      },
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=SOSORO+Museum+Phnom+Penh",
+      "walkMinutes": 5
+    },
+    {
+      "name": {
+        "en": "Night Market",
+        "km": "ផ្សាររាត្រី"
+      },
+      "image": {
+        "src": "/images/night-market.webp",
+        "widths": [
+          800,
+          1280,
+          1920
+        ],
+        "alt": {
+          "en": "Visitors under the Phnom Penh Night Market sign",
+          "km": "ភ្ញៀវទេសចរនៅក្រោមស្លាកផ្សាររាត្រីភ្នំពេញ"
+        },
+        "position": "50% 40%",
+        "credit": {
+          "title": "Night market in Phnom Penh",
+          "by": "Codas",
+          "url": "https://commons.wikimedia.org/wiki/File:Night_market_in_Phnom_Penh.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+      },
+      "type": {
+        "en": "Evening market",
+        "km": "ផ្សារពេលល្ងាច"
+      },
+      "note": {
+        "en": "An evening market by the river for clothes, bags and souvenirs. Usually open Friday to Sunday, 17:00–23:00.",
+        "km": "ផ្សារពេលល្ងាចនៅមាត់ទន្លេ លក់សម្លៀកបំពាក់ កាបូប និងវត្ថុអនុស្សាវរីយ៍។ ជាធម្មតាបើកពីថ្ងៃសុក្រ ដល់ថ្ងៃអាទិត្យ ម៉ោង ១៧:០០–២៣:០០។"
+      },
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Night+Market+Phnom+Penh",
+      "walkMinutes": 10
+    }
+  ],
+  "mapsDestination": "Wat Phnom, Phnom Penh, Cambodia",
+  "next": "riverside",
+  "nextWalkMinutes": 10
+}

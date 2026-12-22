@@ -1,0 +1,197 @@
+{
+  "order": 5,
+  "checked": true,
+  "name": {
+    "en": "Riverside",
+    "km": "មាត់ទន្លេ",
+    "zh": "河滨",
+    "ko": "리버사이드",
+    "ja": "リバーサイド"
+  },
+  "image": {
+    "src": "/images/riverside.webp",
+    "widths": [
+      800,
+      1280,
+      1920
+    ],
+    "alt": {
+      "en": "Palm trees along the riverside promenade",
+      "km": "ដើមឈើតាមផ្លូវដើរកម្សាន្តមាត់ទន្លេ"
+    },
+    "position": "50% 55%",
+    "credit": {
+      "title": "Riverside Park, Phnom Penh",
+      "by": "Christophe95",
+      "url": "https://commons.wikimedia.org/w/index.php?curid=86396970",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  "drawing": "/images/route/riverside.svg",
+  "audio": {
+    "en": "",
+    "km": ""
+  },
+  "facts": {
+    "hours": {
+      "en": "Always open",
+      "km": "បើកជានិច្ច"
+    },
+    "fee": {
+      "en": "Free",
+      "km": "ឥតគិតថ្លៃ"
+    },
+    "time": {
+      "en": "1 hour or more",
+      "km": "១ ម៉ោង ឬច្រើនជាងនេះ"
+    }
+  },
+  "history": {
+    "en": [
+      "This is where Phnom Penh meets its rivers. The Tonle Sap, the Mekong and the Bassac come together here, and the old name for the city, Chaktomuk, means \"four faces\".",
+      "The Tonle Sap does something rare: it changes direction. In the rainy season the Mekong pushes it backwards, towards the great lake. When the rains end, it turns around again.",
+      "The Water Festival celebrates that moment with three days of boat races."
+    ],
+    "km": [
+      "ទីនេះជាកន្លែងដែលភ្នំពេញជួបនឹងទន្លេ។ ទន្លេសាប ទន្លេមេគង្គ និងទន្លេបាសាក់ ជួបគ្នានៅទីនេះ ហើយឈ្មោះចាស់របស់ទីក្រុង គឺចតុមុខ មានន័យថា «មុខបួន»។",
+      "ទន្លេសាបមានលក្ខណៈប្លែកមួយ៖ វាប្តូរទិសហូរ។ នៅរដូវវស្សា ទឹកទន្លេមេគង្គរុញទឹកឱ្យហូរបញ្ច្រាសទៅបឹងទន្លេសាប។ ពេលអស់ភ្លៀង ទឹកក៏ហូរត្រឡប់មកវិញ។",
+      "បុណ្យអុំទូកប្រារព្ធឡើងដើម្បីអបអរពេលវេលានោះ ដោយមានការប្រណាំងទូករយៈពេលបីថ្ងៃ។"
+    ]
+  },
+  "highlight": {
+    "title": {
+      "en": "Chaktomuk Walk Street",
+      "km": "ផ្លូវថ្មើរជើងចតុមុខ"
+    },
+    "text": {
+      "en": "On Saturday and Sunday evenings the riverside road closes to traffic, so people can walk, eat and shop. It runs from the Post Office to the Royal Palace, usually from about 6 pm to 11 pm.",
+      "km": "រៀងរាល់ល្ងាចថ្ងៃសៅរ៍ និងថ្ងៃអាទិត្យ ផ្លូវមាត់ទន្លេត្រូវបិទចរាចរណ៍ ដើម្បីឱ្យមនុស្សដើរលេង ញ៉ាំអាហារ និងទិញឥវ៉ាន់។ ផ្លូវនេះចាប់ពីប៉ុស្តិ៍ប្រៃសណីយ៍ រហូតដល់មុខព្រះបរមរាជវាំង ជាធម្មតាប្រហែលម៉ោង ៦ ល្ងាច ដល់ម៉ោង ១១ យប់។"
+    },
+    "url": {
+      "en": "https://visitcambodia.com/thing-to-do/walking-the-streets-near-the-royal-palace-in-phnom-penh",
+      "km": "https://visitcambodia.com/km/thing-to-do/walking-the-streets-near-the-royal-palace-in-phnom-penh"
+    }
+  },
+  "etiquette": {
+    "en": [
+      "Ask before you photograph monks or people who are praying.",
+      "Keep your phone and bag on the side away from the road."
+    ],
+    "km": [
+      "សូមសុំការអនុញ្ញាត មុនពេលថតរូបព្រះសង្ឃ ឬអ្នកកំពុងបន់ស្រន់។",
+      "សូមកាន់ទូរស័ព្ទ និងកាបូបនៅខាងដែលឆ្ងាយពីផ្លូវ។"
+    ]
+  },
+  "nearby": [
+    {
+      "name": {
+        "en": "Sisowath Quay restaurants",
+        "km": "ភោជនីយដ្ឋានតាមមាត់ទន្លេ"
+      },
+      "image": {
+        "src": "/images/sisowath-quay-restaurants.webp",
+        "widths": [
+          800,
+          1024
+        ],
+        "alt": {
+          "en": "Tuk-tuks outside a restaurant by the river",
+          "km": "តុកតុកនៅមុខភោជនីយដ្ឋានក្បែរទន្លេ"
+        },
+        "credit": {
+          "title": "the fcc",
+          "by": "rubixcuben",
+          "url": "https://www.flickr.com/photos/43153309@N00/4062238145",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+        }
+      },
+      "type": {
+        "en": "Restaurants and cafés",
+        "km": "ភោជនីយដ្ឋាន និងហាងកាហ្វេ"
+      },
+      "note": {
+        "en": "Plenty of places to eat and drink facing the river. Best when the sun goes down.",
+        "km": "មានកន្លែងញ៉ាំអាហារ និងភេសជ្ជៈជាច្រើនទល់មុខទន្លេ។ ល្អបំផុតពេលថ្ងៃលិច។"
+      },
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=restaurants+Sisowath+Quay+Phnom+Penh"
+    },
+    {
+      "name": {
+        "en": "Night Market",
+        "km": "ផ្សាររាត្រី"
+      },
+      "image": {
+        "src": "/images/night-market.webp",
+        "widths": [
+          800,
+          1280,
+          1920
+        ],
+        "alt": {
+          "en": "Visitors under the Phnom Penh Night Market sign",
+          "km": "ភ្ញៀវទេសចរនៅក្រោមស្លាកផ្សាររាត្រីភ្នំពេញ"
+        },
+        "position": "50% 40%",
+        "credit": {
+          "title": "Night market in Phnom Penh",
+          "by": "Codas",
+          "url": "https://commons.wikimedia.org/wiki/File:Night_market_in_Phnom_Penh.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+      },
+      "type": {
+        "en": "Evening market",
+        "km": "ផ្សារពេលល្ងាច"
+      },
+      "note": {
+        "en": "An evening market by the river for clothes, bags and souvenirs. Usually open Friday to Sunday, 17:00–23:00.",
+        "km": "ផ្សារពេលល្ងាចនៅមាត់ទន្លេ លក់សម្លៀកបំពាក់ កាបូប និងវត្ថុអនុស្សាវរីយ៍។ ជាធម្មតាបើកពីថ្ងៃសុក្រ ដល់ថ្ងៃអាទិត្យ ម៉ោង ១៧:០០–២៣:០០។"
+      },
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Night+Market+Phnom+Penh"
+    },
+    {
+      "name": {
+        "en": "River cruises",
+        "km": "ជិះទូកកម្សាន្ត"
+      },
+      "image": {
+        "src": "/images/river-cruises.webp",
+        "widths": [
+          800,
+          1280,
+          1920
+        ],
+        "alt": {
+          "en": "A tour boat on the river in Phnom Penh",
+          "km": "ទូកទេសចរណ៍លើទន្លេនៅភ្នំពេញ"
+        },
+        "credit": {
+          "title": "20171124 Mekong River Phnom Penh 4205 DxO",
+          "by": "Jakub Hałun",
+          "url": "https://commons.wikimedia.org/wiki/File:20171124_Mekong_River_Phnom_Penh_4205_DxO.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        },
+        "position": "50% 75%"
+      },
+      "type": {
+        "en": "Boat trip",
+        "km": "ដំណើរកម្សាន្តតាមទូក"
+      },
+      "note": {
+        "en": "Evening boats leave from Sisowath Quay, and some include dinner. Agree the price before you board.",
+        "km": "ទូកពេលល្ងាចចេញពីមាត់ទន្លេស៊ីសុវត្ថិ ហើយខ្លះមានអាហារពេលល្ងាច។ សូមព្រមព្រៀងតម្លៃមុនពេលឡើងទូក។"
+      },
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=river+cruise+Sisowath+Quay+Phnom+Penh"
+    }
+  ],
+  "mapsDestination": "Sisowath Quay, Phnom Penh, Cambodia",
+  "next": "royal-palace",
+  "nextNote": {
+    "en": "The palace is closed in the evening, so visit it tomorrow morning. From Friday to Sunday, see the Night Market tonight.",
+    "km": "ព្រះបរមរាជវាំងបិទនៅពេលល្ងាច ដូច្នេះសូមទៅទស្សនានៅព្រឹកស្អែក។ ពីថ្ងៃសុក្រ ដល់ថ្ងៃអាទិត្យ យប់នេះសូមទៅមើលផ្សាររាត្រី។"
+  }
+}

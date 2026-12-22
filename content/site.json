@@ -1,0 +1,153 @@
+{
+  "homeImage": {
+    "src": "/images/home.webp",
+    "widths": [
+      800,
+      1280,
+      1920
+    ],
+    "alt": {
+      "en": "Phnom Penh skyline behind the Royal Palace",
+      "km": "ទិដ្ឋភាពទីក្រុងភ្នំពេញ ខាងក្រោយព្រះបរមរាជវាំង"
+    },
+    "position": "50% 60%",
+    "credit": {
+      "title": "Skyline of Phnom Penh",
+      "by": "Mao Piseth",
+      "url": "https://commons.wikimedia.org/w/index.php?curid=130929118",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  "checked": true,
+  "tips": [
+    {
+      "icon": "plane",
+      "title": {
+        "en": "Arriving",
+        "km": "ការមកដល់"
+      },
+      "text": {
+        "en": "Flights use Techo International Airport (KTI), south of the city. Allow 45 to 60 minutes by road.",
+        "km": "ជើងហោះហើរប្រើអាកាសយានដ្ឋានអន្តរជាតិតេជោ (KTI) នៅភាគខាងត្បូងទីក្រុង។ សូមទុកពេលធ្វើដំណើរតាមផ្លូវ៤៥ ទៅ ៦០ នាទី។"
+      }
+    },
+    {
+      "icon": "wheel",
+      "title": {
+        "en": "Getting around",
+        "km": "ការធ្វើដំណើរក្នុងទីក្រុង"
+      },
+      "text": {
+        "en": "Take a tuk-tuk. With the Grab or PassApp phone app you see the fare before you go.",
+        "km": "ជិះតុកតុក។ តាមកម្មវិធីទូរសព្ទ Grab ឬ PassApp អ្នកឃើញតម្លៃមុនពេលធ្វើដំណើរ។"
+      }
+    },
+    {
+      "icon": "sun",
+      "title": {
+        "en": "Best time to visit",
+        "km": "ពេលវេលាល្អបំផុតសម្រាប់ទស្សនា"
+      },
+      "text": {
+        "en": "November to March is cooler and drier.",
+        "km": "ពីខែវិច្ឆិកា ដល់ខែមីនា អាកាសធាតុត្រជាក់ និងស្ងួតជាង។"
+      }
+    }
+  ],
+  "more": [
+    {
+      "name": {
+        "en": "Tuol Sleng Genocide Museum",
+        "km": "សារមន្ទីរឧក្រិដ្ឋកម្មប្រល័យពូជសាសន៍ទួលស្លែង"
+      },
+      "text": {
+        "en": "A former school that the Khmer Rouge used as a prison. A place for quiet reflection.",
+        "km": "អតីតសាលារៀនដែលខ្មែរក្រហមបានប្រើជាពន្ធនាគារ។ ជាកន្លែងសម្រាប់រំឭកដោយស្ងប់ស្ងាត់។"
+      },
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tuol+Sleng+Genocide+Museum+Phnom+Penh"
+    },
+    {
+      "name": {
+        "en": "Olympic Stadium",
+        "km": "ពហុកីឡដ្ឋានជាតិអូឡាំពិក"
+      },
+      "text": {
+        "en": "Local people come here to jog and exercise as the sun goes down.",
+        "km": "អ្នកស្រុកមករត់ និងហាត់ប្រាណនៅទីនេះ ពេលថ្ងៃលិច។"
+      },
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Olympic+Stadium+Phnom+Penh"
+    },
+    {
+      "name": {
+        "en": "Koh Norea",
+        "km": "កោះនរា"
+      },
+      "text": {
+        "en": "Riverside cafés, food and weekend music.",
+        "km": "ហាងកាហ្វេតាមមាត់ទន្លេ អាហារ និងតន្ត្រីចុងសប្តាហ៍។"
+      },
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Koh+Norea+Phnom+Penh"
+    },
+    {
+      "name": {
+        "en": "BKK1",
+        "km": "បឹងកេងកង ១"
+      },
+      "text": {
+        "en": "A neighbourhood to go to for brunch and coffee.",
+        "km": "សង្កាត់សម្រាប់ញ៉ាំអាហារពេលព្រឹក និងកាហ្វេ។"
+      },
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=BKK1+Phnom+Penh"
+    }
+  ],
+  "safety": [
+    {
+      "icon": "cash",
+      "title": {
+        "en": "Bring small, clean dollar notes",
+        "km": "យកក្រដាសប្រាក់ដុល្លារតូចៗ និងស្អាត"
+      },
+      "text": {
+        "en": "Torn or marked notes are often refused. Check the notes you get as change.",
+        "km": "ក្រដាសប្រាក់រហែក ឬប្រឡាក់ ជារឿយៗគេមិនទទួលទេ។ សូមពិនិត្យប្រាក់អាប់ដែលអ្នកទទួល។"
+      }
+    },
+    {
+      "icon": "phone",
+      "title": {
+        "en": "Pay with your phone",
+        "km": "បង់ប្រាក់តាមទូរសព្ទ"
+      },
+      "text": {
+        "en": "Many shops show a KHQR code. Visitors can pay with the Bakong Tourists app. Check its fees first.",
+        "km": "ហាងជាច្រើនមានកូដ KHQR។ ភ្ញៀវទេសចរអាចបង់តាមកម្មវិធី Bakong Tourists។ សូមពិនិត្យថ្លៃសេវាជាមុនសិន។"
+      }
+    },
+    {
+      "icon": "alert",
+      "title": {
+        "en": "\"The palace is closed\"",
+        "km": "\"ព្រះបរមរាជវាំងបិទហើយ\""
+      },
+      "text": {
+        "en": "If a driver tells you this and offers another tour, check at the gate first. It does close from 11:00 to 14:00.",
+        "km": "ប្រសិនបើអ្នកបើកបរប្រាប់ដូច្នេះ ហើយណែនាំដំណើរកម្សាន្តផ្សេង សូមពិនិត្យនៅច្រកចូលជាមុនសិន។ វាំងពិតជាបិទពីម៉ោង ១១:០០ ដល់ ១៤:០០ មែន។"
+      }
+    },
+    {
+      "icon": "bag",
+      "title": {
+        "en": "Keep your bag close",
+        "km": "រក្សាកាបូបនៅជិតខ្លួន"
+      },
+      "text": {
+        "en": "Hold your phone and bag on the side away from the road, also in a tuk-tuk.",
+        "km": "កាន់ទូរសព្ទ និងកាបូបនៅខាងឆ្ងាយពីផ្លូវ សូម្បីតែពេលជិះតុកតុក។"
+      }
+    }
+  ],
+  "team": "",
+  "contactEmail": "",
+  "lastChecked": ""
+}

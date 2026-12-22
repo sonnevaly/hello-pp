@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { @apply bg-paper font-sans text-ink; -webkit-text-size-adjust: 100%; }
+  body { @apply text-lg font-medium leading-relaxed; }
+  h2 { @apply font-display text-3xl font-bold leading-tight md:text-4xl; }
+  /* Khmer stacks marks above and below the line, so it needs more room. */
+  :lang(km) { line-height: 1.8; }
+  h1:lang(km), h2:lang(km), .font-display:lang(km) { line-height: 1.55; }
+  /* Keep Korean words whole at line ends. */
+  :lang(ko) { word-break: keep-all; }
+  :focus-visible { outline: 3px solid theme('colors.gold'); outline-offset: 3px; box-shadow: 0 0 0 3px theme('colors.ink'); }
+}
+
+@layer components {
+  .wrap { @apply mx-auto w-full max-w-6xl px-5 md:px-8; }
+  .btn { text-shadow: none;
+    @apply inline-flex min-h-14 items-center justify-center gap-3 rounded-full bg-gold px-7 py-3 text-center text-lg font-bold leading-snug text-ink transition-colors hover:bg-[#FFCB52] active:brightness-90 disabled:opacity-50;
+  }
+  .btn-outline { @apply inline-flex min-h-14 items-center justify-center gap-3 rounded-full border-2 border-sign px-4 py-2 text-center font-bold leading-snug text-sign transition-colors hover:bg-mist active:bg-mist; }
+  .link { @apply font-semibold text-sign underline decoration-2 underline-offset-4; }
+  /* White card that overlaps the bottom of a hero photo. */
+  .float-card { @apply relative z-10 -mt-16 rounded-3xl bg-white p-6 shadow-[0_12px_32px_rgba(12,31,77,0.14)] md:p-10; }
+  .round-arrow { @apply grid h-12 w-12 shrink-0 place-items-center rounded-full; }
+}
+
+@media print {
+  html { background: white !important; }
+  .no-print { display: none !important; }
+}

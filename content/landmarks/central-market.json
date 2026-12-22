@@ -1,0 +1,152 @@
+{
+  "order": 3,
+  "checked": true,
+  "name": {
+    "en": "Central Market",
+    "km": "ផ្សារធំថ្មី",
+    "zh": "中央市场",
+    "ko": "중앙시장",
+    "ja": "セントラル・マーケット"
+  },
+  "image": {
+    "src": "/images/central-market.webp",
+    "widths": [
+      800,
+      1280,
+      1920
+    ],
+    "alt": {
+      "en": "Central Market",
+      "km": "ផ្សារធំថ្មី"
+    },
+    "position": "50% 45%",
+    "credit": {
+      "title": "20171125 Central Market, Phnom Penh 4368 DxO",
+      "by": "Jakub Hałun",
+      "url": "https://commons.wikimedia.org/w/index.php?curid=75408558",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  "drawing": "/images/route/central-market.svg",
+  "audio": {
+    "en": "",
+    "km": ""
+  },
+  "facts": {
+    "hours": {
+      "en": "About 7:00–17:00. Stalls vary",
+      "km": "ប្រហែល ៧:០០–១៧:០០។ តូបនីមួយៗខុសគ្នា"
+    },
+    "fee": {
+      "en": "Free",
+      "km": "ឥតគិតថ្លៃ"
+    },
+    "time": {
+      "en": "About 1 hour",
+      "km": "ប្រហែល ១ ម៉ោង"
+    }
+  },
+  "history": {
+    "en": [
+      "Locals call this Phsar Thmei, the \"New Market\". The yellow art deco building opened in 1937, on land that was once marsh.",
+      "Look up when you are inside: four wings meet under one huge dome.",
+      "It was restored with French support, and the work finished in 2011."
+    ],
+    "km": [
+      "អ្នកស្រុកហៅទីនេះថា ផ្សារថ្មី។ អគារពណ៌លឿងរចនាបថ Art Deco នេះបានបើកនៅឆ្នាំ ១៩៣៧ លើដីដែលពីមុនជាដីភក់ទំនាប។",
+      "ពេលនៅខាងក្នុង សូមមើលទៅលើ៖ អគារស្លាបបួនជួបគ្នានៅក្រោមដំបូលមូលដ៏ធំមួយ។",
+      "ផ្សារត្រូវបានជួសជុលដោយមានការគាំទ្រពីប្រទេសបារាំង ហើយការងារបានបញ្ចប់នៅឆ្នាំ ២០១១។"
+    ]
+  },
+  "etiquette": {
+    "en": [
+      "Ask before you photograph sellers or their stalls.",
+      "The market gets crowded. Keep your bag closed and in front of you."
+    ],
+    "km": [
+      "សូមសុំការអនុញ្ញាត មុនពេលថតរូបអ្នកលក់ ឬតូបរបស់ពួកគេ។",
+      "ផ្សារមានមនុស្សច្រើន។ សូមបិទកាបូប ហើយដាក់នៅខាងមុខខ្លួន។"
+    ]
+  },
+  "nearby": [
+    {
+      "name": {
+        "en": "Stalls in Central Market",
+        "km": "តូបក្នុងផ្សារធំថ្មី"
+      },
+      "image": {
+        "src": "/images/central-market-stalls.webp",
+        "widths": [
+          800,
+          1280,
+          1920
+        ],
+        "alt": {
+          "en": "A fruit stall at Central Market",
+          "km": "តូបលក់ផ្លែឈើនៅផ្សារធំថ្មី"
+        },
+        "credit": {
+          "title": "Phnom Penh-Phsar Thom Thmei-24-Obst-2007-gje",
+          "by": "Gerd Eichmann",
+          "url": "https://commons.wikimedia.org/wiki/File:Phnom_Penh-Phsar_Thom_Thmei-24-Obst-2007-gje.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        },
+        "position": "50% 45%"
+      },
+      "type": {
+        "en": "Food and souvenirs",
+        "km": "អាហារ និងវត្ថុអនុស្សាវរីយ៍"
+      },
+      "note": {
+        "en": "Food, clothes and souvenirs under one roof. Look for a krama, the checked Cambodian scarf.",
+        "km": "អាហារ សម្លៀកបំពាក់ និងវត្ថុអនុស្សាវរីយ៍ នៅក្រោមដំបូលតែមួយ។ សូមរកមើលក្រមាខ្មែរ។"
+      },
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Central+Market+Phnom+Penh"
+    },
+    {
+      "name": {
+        "en": "Orussey Market",
+        "km": "ផ្សារអូរឬស្សី"
+      },
+      "image": {
+        "src": "/images/orussey-market.webp",
+        "widths": [
+          800,
+          1280,
+          1920
+        ],
+        "alt": {
+          "en": "The entrance of Orussey Market",
+          "km": "ច្រកចូលផ្សារអូរឬស្សី"
+        },
+        "position": "50% 80%",
+        "credit": {
+          "title": "Orousseymarket",
+          "by": "WhisperToMe",
+          "url": "https://commons.wikimedia.org/wiki/File:Orousseymarket.jpg",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+        }
+      },
+      "type": {
+        "en": "Local market",
+        "km": "ផ្សារ"
+      },
+      "note": {
+        "en": "A big, crowded market where local people shop. Go for daily life and cheap food stalls.",
+        "km": "ផ្សារធំដែលមានមនុស្សច្រើន និងជាកន្លែងអ្នកស្រុកទិញទំនិញ។ ល្អសម្រាប់មើលជីវភាពប្រចាំថ្ងៃ និងញ៉ាំអាហារតម្លៃថោក។"
+      },
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Orussey+Market+Phnom+Penh",
+      "walkMinutes": 15
+    }
+  ],
+  "mapsDestination": "Central Market, Phnom Penh, Cambodia",
+  "next": "wat-phnom",
+  "nextWalkMinutes": 15,
+  "nextNote": {
+    "en": "Have lunch and rest first. It is hottest from about 12:30 to 15:00.",
+    "km": "សូមញ៉ាំអាហារថ្ងៃត្រង់ ហើយសម្រាកសិន។ អាកាសធាតុក្តៅបំផុតពីម៉ោងប្រហែល ១២:៣០ ដល់ ១៥:០០។"
+  }
+}

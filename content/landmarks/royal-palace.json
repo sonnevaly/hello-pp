@@ -1,0 +1,198 @@
+{
+  "order": 1,
+  "checked": true,
+  "name": {
+    "en": "Royal Palace",
+    "km": "ព្រះបរមរាជវាំង",
+    "zh": "王宫",
+    "ko": "왕궁",
+    "ja": "王宮"
+  },
+  "image": {
+    "src": "/images/royal-palace.webp",
+    "widths": [
+      800,
+      1280,
+      1920
+    ],
+    "alt": {
+      "en": "The Throne Hall of the Royal Palace",
+      "km": "ព្រះទីនាំងទេវាវិនិច្ឆ័យ ក្នុងព្រះបរមរាជវាំង"
+    },
+    "position": "50% 75%",
+    "credit": {
+      "title": "Throne Hall, Royal Palace, Phnom Penh, Cambodia",
+      "by": "Nikin Kovilakath",
+      "url": "https://commons.wikimedia.org/w/index.php?curid=12579876",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+    }
+  },
+  "drawing": "/images/route/royal-palace.svg",
+  "audio": {
+    "en": "",
+    "km": ""
+  },
+  "facts": {
+    "hours": {
+      "en": "8:00–11:00 and 14:00–17:00",
+      "km": "៨:០០–១១:០០ និង ១៤:០០–១៧:០០"
+    },
+    "closed": {
+      "en": "Closed 11:00–14:00",
+      "km": "បិទ ១១:០០–១៤:០០"
+    },
+    "fee": {
+      "en": "About US$10 for foreigners",
+      "km": "ប្រហែល ១០ ដុល្លារ សម្រាប់ជនបរទេស"
+    },
+    "feeShort": {
+      "en": "About US$10",
+      "km": "ប្រហែល ១០ ដុល្លារ"
+    },
+    "time": {
+      "en": "1.5 to 2 hours",
+      "km": "១,៥ ទៅ ២ ម៉ោង"
+    },
+    "dress": {
+      "en": "Shoulders and knees covered",
+      "km": "បិទបាំងស្មា និងជង្គង់"
+    }
+  },
+  "notice": {
+    "en": "Closed from 11:00 to 14:00, and sometimes for royal ceremonies. Ticket sales stop at about 10:30 and 16:30.",
+    "km": "បិទពីម៉ោង ១១:០០ ដល់ ១៤:០០ ហើយជួនកាលបិទសម្រាប់ព្រះរាជពិធី។ ការលក់សំបុត្រឈប់នៅម៉ោងប្រហែល ១០:៣០ និង ១៦:៣០។"
+  },
+  "history": {
+    "en": [
+      "The Royal Palace is the official home of the King of Cambodia. King Norodom built the first palace here in the 1860s, when the capital moved back to Phnom Penh from Oudong.",
+      "Much of what you see today was rebuilt in the early 20th century.",
+      "The Silver Pagoda stands in the compound next door and is open to visitors. Its floor has more than 5,000 silver tiles. Most are covered to protect them, but you can see some near the entrance. The King's private residence is not open."
+    ],
+    "km": [
+      "ព្រះបរមរាជវាំងជាព្រះរាជដំណាក់ផ្លូវការរបស់ព្រះមហាក្សត្រកម្ពុជា។ ព្រះបាទនរោត្តមបានសាងសង់វាំងដំបូងនៅទីនេះក្នុងទសវត្សរ៍ឆ្នាំ ១៨៦០ នៅពេលរាជធានីផ្លាស់ពីឧដុង្គមកភ្នំពេញវិញ។",
+      "សំណង់ភាគច្រើនដែលអ្នកឃើញសព្វថ្ងៃ ត្រូវបានសាងសង់ឡើងវិញនៅដើមសតវត្សរ៍ទី ២០។",
+      "វត្តព្រះកែវមរកតស្ថិតនៅក្នុងបរិវេណជាប់គ្នា ហើយបើកឱ្យភ្ញៀវចូលទស្សនា។ កម្រាលវត្តមានបន្ទះប្រាក់ជាង ៥០០០ បន្ទះ។ បន្ទះភាគច្រើនត្រូវបានគ្របដើម្បីការពារ ប៉ុន្តែអ្នកអាចមើលឃើញខ្លះនៅជិតច្រកចូល។ ព្រះរាជដំណាក់ផ្ទាល់របស់ព្រះមហាក្សត្រមិនបើកឱ្យចូលទេ។"
+    ]
+  },
+  "etiquette": {
+    "en": [
+      "Cover your shoulders and knees.",
+      "Do not take photos inside the Silver Pagoda or the Throne Hall.",
+      "Take off your shoes and hat before you enter a sacred building."
+    ],
+    "km": [
+      "សូមស្លៀកពាក់បិទបាំងស្មា និងជង្គង់។",
+      "សូមកុំថតរូបនៅខាងក្នុងវត្តព្រះកែវមរកត ឬព្រះទីនាំងទេវាវិនិច្ឆ័យ។",
+      "សូមដោះស្បែកជើង និងមួក មុនពេលចូលអគារសក្ការៈ។"
+    ]
+  },
+  "nearby": [
+    {
+      "name": {
+        "en": "Street 178",
+        "km": "ផ្លូវលេខ ១៧៨"
+      },
+      "image": {
+        "src": "/images/street-178-museum.webp",
+        "widths": [
+          800,
+          1280,
+          1920
+        ],
+        "alt": {
+          "en": "The National Museum, beside Street 178",
+          "km": "សារមន្ទីរជាតិ នៅក្បែរផ្លូវលេខ ១៧៨"
+        },
+        "position": "50% 40%",
+        "credit": {
+          "title": "2016 Phnom Penh, Muzeum Narodowe Kambodży (15)",
+          "by": "Marcin Konsek",
+          "url": "https://commons.wikimedia.org/w/index.php?curid=58344353",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      },
+      "type": {
+        "en": "Art and souvenirs",
+        "km": "សិល្បៈ និងវត្ថុអនុស្សាវរីយ៍"
+      },
+      "note": {
+        "en": "Known as Art Street. Small galleries and shops sell art, souvenirs and silk, next to the National Museum.",
+        "km": "គេស្គាល់ថាជាផ្លូវសិល្បៈ។ មានវិចិត្រសាល និងហាងតូចៗលក់ស្នាដៃសិល្បៈ វត្ថុអនុស្សាវរីយ៍ និងសូត្រ នៅជាប់សារមន្ទីរជាតិ។"
+      },
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Street+178+National+Museum+Phnom+Penh"
+    },
+    {
+      "name": {
+        "en": "Kandal Market",
+        "km": "ផ្សារកណ្តាល"
+      },
+      "image": {
+        "src": "/images/kandal-market.webp",
+        "widths": [
+          800,
+          1280,
+          1920
+        ],
+        "alt": {
+          "en": "Food stalls at Kandal Market",
+          "km": "តូបអាហារនៅផ្សារកណ្តាល"
+        },
+        "credit": {
+          "title": "Kandal Market",
+          "by": "Photogoddle",
+          "url": "https://commons.wikimedia.org/w/index.php?curid=76207771",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      },
+      "type": {
+        "en": "Local market",
+        "km": "ផ្សារ"
+      },
+      "note": {
+        "en": "A busy neighbourhood market with fresh food and street snacks. Come hungry.",
+        "km": "ផ្សារដ៏មមាញឹករបស់អ្នកស្រុក មានអាហារស្រស់ និងអាហារសម្រន់។"
+      },
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Phsar+Kandal+Phnom+Penh",
+      "walkMinutes": 10
+    },
+    {
+      "name": {
+        "en": "Bassac Lane",
+        "km": "ផ្លូវបាសាក់"
+      },
+      "image": {
+        "src": "/images/bassac-lane.webp",
+        "widths": [
+          800,
+          1024
+        ],
+        "alt": {
+          "en": "Bars and visitors in Bassac Lane at night",
+          "km": "បារ និងភ្ញៀវនៅផ្លូវបាសាក់ពេលយប់"
+        },
+        "position": "50% 60%",
+        "credit": {
+          "title": "Bassac Lane in Phnom Penh",
+          "by": "Y. Hila",
+          "url": "https://www.flickr.com/photos/yhila/49168043348",
+          "license": "Used with permission"
+        }
+      },
+      "type": {
+        "en": "Restaurants and bars",
+        "km": "ភោជនីយដ្ឋាន និងបារ"
+      },
+      "note": {
+        "en": "A small lane of restaurants, bars and shops, good for the evening. Take a tuk-tuk.",
+        "km": "ផ្លូវតូចមួយដែលមានភោជនីយដ្ឋាន បារ និងហាង ល្អសម្រាប់ពេលល្ងាច។ សូមជិះតុកតុក។"
+      },
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bassac+Lane+Phnom+Penh"
+    }
+  ],
+  "mapsDestination": "Royal Palace, Phnom Penh, Cambodia",
+  "next": "national-museum",
+  "nextWalkMinutes": 5
+}
