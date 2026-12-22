@@ -4,19 +4,20 @@
     "widths": [
       800,
       1280,
-      1920
+      1920,
+      2560
     ],
     "alt": {
-      "en": "Phnom Penh skyline behind the Royal Palace",
-      "km": "ទិដ្ឋភាពទីក្រុងភ្នំពេញ ខាងក្រោយព្រះបរមរាជវាំង"
+      "en": "Phnom Penh at sunset, with city lights coming on",
+      "km": "ទីក្រុងភ្នំពេញពេលថ្ងៃលិច ដែលមានភ្លើងចាប់ផ្តើមបំភ្លឺ"
     },
-    "position": "50% 60%",
+    "position": "50% 50%",
     "credit": {
-      "title": "Skyline of Phnom Penh",
-      "by": "Mao Piseth",
-      "url": "https://commons.wikimedia.org/w/index.php?curid=130929118",
+      "title": "Phnom Penh sunset",
+      "by": "Dmitry A. Mottl",
+      "url": "https://commons.wikimedia.org/wiki/File:Phnom_Penh_sunset.jpg",
       "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   },
   "checked": true,
