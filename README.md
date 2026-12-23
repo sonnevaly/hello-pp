@@ -110,4 +110,18 @@ If you use a custom domain, add the environment variable `NUXT_PUBLIC_SITE_URL` 
 
 Open `/qr` on the published site. It has a code for the home page (good for slides) and one for each landmark. Check the website address, then print (one code per sheet) or download PNG files for slides. The home page does not link to `/qr`, but anyone with the address can open it.
 
+Each code ends in `?from=sign`, which is how scans are counted. Codes made before this was added still open the right page, but count as normal visits.
+
 Decide on the final domain before printing: the codes contain the full address. Scan every printed code with a phone before putting it up.
+
+## Count scans and languages
+
+The site uses Vercel Web Analytics, which sets no cookies. Turn it on once: open the project on [vercel.com](https://vercel.com), choose **Analytics** and click **Enable**, then redeploy. The numbers appear there under **Pages**:
+
+| Page name | Meaning |
+| --- | --- |
+| `/scan/wat-phnom/km` | Someone scanned the Wat Phnom code; the site opened in Khmer |
+| `/landmark/wat-phnom/en` | Someone opened the page another way, in English |
+| `/scan/home/en` | Someone scanned the home page code |
+
+A scan is one opening, not one person. The language is the one shown when the page opened, so later switches are not counted. Ad blockers can hide some visits. The code is in `plugins/analytics.client.ts`.

@@ -33,9 +33,11 @@ onMounted(() => {
     const result = await Promise.all(
       (origin ? pages : []).map(async ({ id, path, name }) => {
         const url = origin + path
+        // The tag lets plugins/analytics.client.ts count scans apart from other visits.
+        const target = `${url}?from=sign`
         const [svg, png] = await Promise.all([
-          QRCode.toString(url, { ...options, type: 'svg' }),
-          QRCode.toDataURL(url, { ...options, width: 1200 }),
+          QRCode.toString(target, { ...options, type: 'svg' }),
+          QRCode.toDataURL(target, { ...options, width: 1200 }),
         ])
         return { id, name, url, svg, png }
       }),
